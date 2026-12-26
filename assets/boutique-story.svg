@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="room" x2="1" y2="1">
+      <stop stop-color="#e4dbcf"/>
+      <stop offset="1" stop-color="#baaa99"/>
+    </linearGradient>
+    <linearGradient id="window" x2="0" y2="1">
+      <stop stop-color="#d5c4b1"/>
+      <stop offset="1" stop-color="#f1e8dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#room)"/>
+  <path d="M78 80h230v500H78z" fill="url(#window)" opacity=".8"/>
+  <path d="M193 80v500M78 327h230" stroke="#b5a391" stroke-width="11" opacity=".8"/>
+  <path d="M0 806h800v194H0z" fill="#827264" opacity=".2"/>
+  <path d="M170 317h471M198 295h417" fill="none" stroke="#554c43" stroke-width="12" stroke-linecap="round"/>
+  <path d="M235 295v78m80-78v83m82-83v78m82-78v84m82-84v78m49-78v84" stroke="#6f6254" stroke-width="5"/>
+  <path d="m210 373 25-18 25 18 28 75-17 220h-73l-17-220Zm80 6 25-18 25 18 27 67-15 239h-73l-15-239Zm82-6 25-18 25 18 27 78-15 219h-73l-15-219Zm82 5 25-17 25 17 28 67-17 230h-73l-15-230Zm82-5 25-18 25 18 28 78-17 219h-73l-15-219Z" fill="#a87960"/>
+  <path d="m319 379 21-18 25 18 27 69-15 239h-73l-15-239Zm164-1 25-18 25 18 28 67-17 230h-73l-15-230Z" fill="#d6c8b6"/>
+  <path d="M144 791h512" stroke="#625447" stroke-width="9" stroke-linecap="round"/>
+  <path d="M248 790 219 923m303-133 34 133" stroke="#625447" stroke-width="10" stroke-linecap="round"/>
+  <path d="M101 628c26-85 28-143 0-221m581 221c-26-85-28-143 0-221" fill="none" stroke="#f2e8dc" stroke-width="5" opacity=".4"/>
+</svg>
