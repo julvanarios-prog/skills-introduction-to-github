@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#e7e3da"/>
+      <stop offset="1" stop-color="#c8c4b8"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="1" y2="1">
+      <stop stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#d9d2c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="198" cy="198" r="126" fill="#f6f3ee" opacity=".6"/>
+  <path d="M165 865c122-75 325-69 457 0" fill="#777265" opacity=".13"/>
+  <path d="m400 180-71 78-86-35-105 93 82 142 66-34-21 327h270l-21-327 66 34 82-142-105-93-86 35Z" fill="url(#shirt)" stroke="#b4aa9c" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m329 258 71 68 71-68m-71-12v508m-152-338 72 119m223-119-72 119" fill="none" stroke="#c4b9aa" stroke-width="7"/>
+  <path d="M350 230c0 25 22 45 50 45s50-20 50-45" fill="none" stroke="#a99b8d" stroke-width="8"/>
+  <path d="M346 548h108m-112 51h116m-119 51h122" stroke="#e9e3da" stroke-width="4" opacity=".85"/>
+  <path d="M365 774v33m70-33v33" stroke="#b4aa9c" stroke-width="7"/>
+</svg>
